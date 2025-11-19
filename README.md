@@ -1,3 +1,5 @@
+![Screenshot of the application](screenshot.png)
+
 # Instructions
 
 Run `Main` and try submitting your information.
